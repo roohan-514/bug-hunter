@@ -1,0 +1,10 @@
+repositories:
+  - name: "roohan-514/research-assistant"
+    bug_labels:
+      - "bug"
+    lookback_hours: 48
+
+  - name: "roohan-514/finance-agent"
+    bug_labels:
+      - "bug"
+    lookback_hours: 48
